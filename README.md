@@ -4,6 +4,8 @@ An all-in-one launcher for **MX Simulator** on Windows. It puts everything aroun
 
 It never touches the game while it runs. It only starts MX Simulator and copies or removes files, and it asks before it changes anything.
 
+**Questions, bug reports or ideas?** Join the [Discord](https://discord.gg/KMqctt4fcR).
+
 ## Download
 
 **Latest version: v1.0.0**: [download RadiantLauncher-v1.0.0.zip](https://github.com/radiantdecalsmx/Radiant-Launcher/releases/download/v1.0.0/RadiantLauncher-v1.0.0.zip) (12.5 MB)
@@ -67,6 +69,7 @@ Use the whole launcher with a controller (DualSense, Xbox and others): D-pad or 
 - **"Set the game folder in Settings"**: open **Settings** and point *Install folder* at the folder with `mx.exe`, and *Personal folder* at `%LOCALAPPDATA%\MX Simulator`.
 - **The Play tab won't start a race**: close MX Simulator first. The game saves its own settings when it closes, which would undo the race you set up.
 - **A mod didn't install**: the install preview says why. If you're unsure what type a mod is, the launcher asks instead of guessing.
+- **Still stuck?** Ask on the [Discord](https://discord.gg/KMqctt4fcR).
 
 ## Version history
 - **[v1.0.0](https://github.com/radiantdecalsmx/Radiant-Launcher/releases/tag/v1.0.0)** (19 Dec 2026): First release: Home, Play, Mods (with Create New Mod), Race, Servers, Screenshots, Setups, controller support and play time.
