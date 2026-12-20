@@ -29,7 +29,7 @@ That's it: the launcher is one file with everything it needs inside, so there's 
 
 **Game snapshots:** when you press PLAY, RADIANT Launcher checks whether jlv has posted a newer MX Simulator snapshot on the forum and asks before doing anything. **Update and play** downloads it from mxsimulator.com, checks it, keeps your old `mx.exe` as `mx-<old version>.exe.old` and puts the new one in place. You can also play without updating, skip that snapshot, or turn the check off in Settings.
 
-**Check your download:** the SHA-256 of `RadiantLauncher-v1.0.1.exe` is `336add85643541dafc6a43075a423fb04fbb9bef859864754ceebaa34d6b5022`.
+**Check your download:** the SHA-256 of `RadiantLauncher-v1.0.1.exe` is `1c961c791d34893fd96c18ce95b8d3bd542b998655fdb12f4a9ac6ad6247688e`.
 
 ## Screenshots
 
