@@ -6,6 +6,8 @@ It never touches the game while it runs. It only starts MX Simulator and copies 
 
 **Questions, bug reports or ideas?** Join the [Discord](https://discord.gg/KMqctt4fcR).
 
+![RADIANT Launcher home screen](images/home.png)
+
 ## Download
 
 **Latest version: v1.0.1**: [download RadiantLauncher-v1.0.1.exe](https://github.com/radiantdecalsmx/Radiant-Launcher/releases/download/v1.0.1/RadiantLauncher-v1.0.1.exe) (45.5 MB)
@@ -28,6 +30,14 @@ That's it: the launcher is one file with everything it needs inside, so there's 
 **Game snapshots:** when you press PLAY, RADIANT Launcher checks whether jlv has posted a newer MX Simulator snapshot on the forum and asks before doing anything. **Update and play** downloads it from mxsimulator.com, checks it, keeps your old `mx.exe` as `mx-<old version>.exe.old` and puts the new one in place. You can also play without updating, skip that snapshot, or turn the check off in Settings.
 
 **Check your download:** the SHA-256 of `RadiantLauncher-v1.0.1.exe` is `336add85643541dafc6a43075a423fb04fbb9bef859864754ceebaa34d6b5022`.
+
+## Screenshots
+
+| Play | Mods |
+|---|---|
+| ![Play tab: set up an offline race](images/play.png) | ![Mods tab: your installed mods](images/mods.png) |
+| **Servers** | **Race** |
+| ![Servers tab: every public server](images/servers.png) | ![Race tab: upcoming races to sign up for](images/race.png) |
 
 ## What it does
 
